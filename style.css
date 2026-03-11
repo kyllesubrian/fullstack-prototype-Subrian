@@ -1,0 +1,202 @@
+/* ==================== */
+/* PAGE VISIBILITY */
+/* ==================== */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==================== */
+/* ROLE-BASED VISIBILITY */
+/* ==================== */
+.role-logged-out {
+    display: flex !important;
+}
+
+.role-logged-in {
+    display: none !important;
+}
+
+.role-admin {
+    display: none !important;
+}
+
+body.authenticated .role-logged-out {
+    display: none !important;
+}
+
+body.authenticated .role-logged-in {
+    display: flex !important;
+}
+
+body.authenticated.is-admin .role-admin {
+    display: flex !important;
+}
+
+/* ==================== */
+/* NAVIGATION STYLES */
+/* ==================== */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+}
+
+.nav-link .rounded-circle {
+    background-color: rgba(255,255,255,0.9) !important;
+}
+
+/* ==================== */
+/* CARD STYLES */
+/* ==================== */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    padding: 1rem 1.5rem;
+}
+
+/* ==================== */
+/* HOME PAGE - CLEAN CENTERED */
+/* ==================== */
+.display-1 {
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+/* ==================== */
+/* BUTTON STYLES */
+/* ==================== */
+.btn {
+    border-radius: 8px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    border-color: #4338ca;
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    background-color: #10b981;
+    border-color: #10b981;
+}
+
+/* ==================== */
+/* TABLE STYLES */
+/* ==================== */
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ==================== */
+/* FORM STYLES */
+/* ==================== */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    padding: 0.6rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.1);
+}
+
+/* ==================== */
+/* BADGE STYLES */
+/* ==================== */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.8em;
+    border-radius: 20px;
+}
+
+/* ==================== */
+/* MODAL STYLES */
+/* ==================== */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-radius: 12px 12px 0 0;
+}
+
+.modal-footer {
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+}
+
+/* ==================== */
+/* TOAST STYLES */
+/* ==================== */
+.toast {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.toast-header {
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+}
+
+/* ==================== */
+/* RESPONSIVE */
+/* ==================== */
+@media (max-width: 768px) {
+    .display-1 {
+        font-size: 3.5rem;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+}
